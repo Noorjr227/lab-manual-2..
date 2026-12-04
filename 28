@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    unsigned short val = 0;
+    cout << "Initial value: " << val << endl;
+    val = val - 1; // Underflow
+    cout << "After subtracting 1: " << val << endl;
+    // It wraps around to the maximum value of unsigned short (65535)
+    return 0;
+}
