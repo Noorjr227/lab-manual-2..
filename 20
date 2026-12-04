@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    char ch;
+
+    // Use cin: (problem - will skip over blanks, tabs, <CR>)
+    cout << "Strike any key to continue";
+    cin >> ch;
+
+    // Use cin.get(): (will read the next character entered, even whitespace)
+    cin.get();          // clears the Enter key left in the buffer
+    cout << "Strike any key to continue";
+    cin.get(ch);
+
+    return 0;
+}
