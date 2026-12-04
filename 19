@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    char ch = 'C';
+
+    // C-Style cast: data type name in ( )
+    cout << ch << " is " << (int)ch << endl;
+
+    // Prestandard C++ cast: value in ( )
+    cout << ch << " is " << int(ch) << endl;
+
+    // Both are still supported in C++, although static_cast is preferred
+    return 0;
+}
