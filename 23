@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    char ch;
+    int score;
+
+    cout << "Enter your test score: ";
+    cin >> score;
+
+    // Mixing cin >> and cin.get() in the same program can cause
+    // input errors that are hard to detect.
+    // To skip over unneeded characters left in the keyboard buffer:
+    cin.ignore();           // skip next char
+    cin.ignore(10, '\n');   // skip the next
+                            // 10 char. or until a '\n'
+
+    cout << "Press Enter to see your grade...";
+    cin.get(ch);
+
+    return 0;
+}
