@@ -1,0 +1,18 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main()
+{
+    double s = 4.0;
+    double area, root, value;
+
+    area = pow(s, 2);       // Area = s^2, written as pow(s, 2)
+    root = sqrt(16.0);
+    value = abs(-9);
+
+    cout << "Area is " << area << endl;
+    cout << "Square root is " << root << endl;
+    cout << "Absolute value is " << value << endl;
+    return 0;
+}
