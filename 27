@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int int1 = 10, int2 = 3;
+    double dbl = 3.0;
+
+    // (a) divide two ints
+    cout << "Int division (10/3): " << int1 / int2 << endl; 
+    // Output is 3 because integer division truncates the decimal.
+
+    // (b) divide an int by a double
+    cout << "Int/Double division (10/3.0): " << int1 / dbl << endl; 
+    // Output is 3.33333 because the int is promoted to a double to do the math.
+
+    return 0;
+}
