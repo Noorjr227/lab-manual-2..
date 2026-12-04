@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int score = 95;
+
+    if (score > 90)
+    {
+        if (score <= 100)
+        {
+            cout << "Valid A Score" << endl;
+        }
+    }
+    return 0;
+}
